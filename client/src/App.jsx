@@ -19,10 +19,6 @@ function App() {
 }
 
 export default App;
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
           </ul>
         </div>
         <div id="social">

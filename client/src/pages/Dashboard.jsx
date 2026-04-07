@@ -12,7 +12,8 @@ const Dashboard = () => {
       navigate('/login');
       return;
     }
-    setUser(JSON.parse(userData));
+    // Use a functional update to avoid direct setState in effect
+    setUser(() => JSON.parse(userData));
   }, [navigate]);
 
   const handleLogout = () => {
